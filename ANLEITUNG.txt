@@ -1,0 +1,20 @@
+Amaurot – Webcomic: Ordner zum Hochladen
+
+Dieser Ordner ist die Website des Comics (index.html + Ordner img).
+So wird er eingebettet:
+
+1. Den ganzen Ordner auf einen Webspace hochladen,
+   z. B. Hochschul-Webspace, Netlify (Ordner per Drag & Drop) oder GitHub Pages.
+   Danach hat der Comic eine eigene Adresse, z. B. https://amaurot.example.org/
+
+2. Auf der Zielseite diesen Code einfügen (Adresse ersetzen):
+
+<iframe src="https://amaurot.example.org/index.html"
+        title="Amaurot – Webcomic von Aeneas Endres und Thao Pham"
+        width="100%" height="900" style="border:0" loading="lazy"></iframe>
+
+Hinweise
+- Die Höhe (900) kann beliebig angepasst werden; im Rahmen wird gescrollt.
+- Die animierten Panels laufen stumm und starten automatisch beim Scrollen.
+- Die Schriften sind in der Seite enthalten, es wird nichts von fremden Servern geladen.
+- Lokal per Doppelklick geöffnet funktioniert die Seite ebenfalls.
